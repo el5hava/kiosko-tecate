@@ -1,0 +1,109 @@
+KIOSKO TURISTICO - TECATE PUEBLO MAGICO (demostracion)
+=======================================================
+
+COMO USARLO DESDE LA USB
+1. Copia la carpeta completa "kiosko-tecate" a la USB.
+2. Doble clic en INICIAR-KIOSKO.bat -> pantalla completa tipo kiosko (salir: Alt+F4).
+   O doble clic en index.html para abrirlo en una ventana normal.
+3. No necesita instalar nada. Funciona en Edge, Chrome, Firefox y Safari.
+
+INSTALAR COMO APP (WEB APP / PWA)
+- Los navegadores solo permiten instalar desde https:// o desde http://localhost
+  (no desde un archivo abierto de la USB).
+- En una PC: INICIAR-SERVIDOR.bat -> abre http://localhost:8080 y permite instalar.
+- Para celulares y tablets: publica la carpeta en un hosting con HTTPS. Android Chrome:
+  menu -> "Instalar app". iPhone/iPad Safari: Compartir -> "Agregar a inicio".
+
+PANTALLA DE INICIO
+- Solo mensaje de bienvenida sobre video hero. El video se toma de internet (data.js > site.heroVideo);
+  si tarda mas de 7 s o falla, entra el video animado de la carpeta media y, si tambien falla,
+  la ilustracion animada. Aplica tambien en los temas por temporada.
+- Colores "roca y piedra". El icono del encabezado, carga e inicio es animado y cambia segun el tema
+  forzado, el evento principal (feria, concierto, deportivo, cultural, gastronomico) o la fecha.
+  Un logo propio cargado en Gestion > Sitio lo reemplaza.
+- El icono clasico alterna cada 10 s: destellos, pan, cerveza y montana. Cada tema tiene una
+  animacion extra (cohetes, velas, nieve, brindis, globos, ecualizador, balon, reflector, taco).
+- El menu superior/inferior navega. Ayuda y emergencias, Anuncia tu negocio, contactos y aviso de
+  privacidad estan en el engrane.
+- Todos los controles de configuracion estan en UN boton (engrane): modo oscuro, idioma,
+  tamano de letra, tema visual, pantalla completa, instalar app, avisos de eventos y acceso.
+
+VISITANTE Y REGISTRADO
+- Sin cuenta (lo indispensable): Inicio, Mapa, Eventos, Explorar, fichas de lugares y eventos, comentarios (solo lectura), QR "como llegar" al
+  celular y WhatsApp.
+- Con cuenta gratuita (funciones ampliadas): guardar lugares, Mi viaje, Rutas, spots de Fotos y
+  publicar comentarios. Las cuentas de gestion (comercio y Ayuntamiento) ven todo.
+- "Anuncia tu negocio" (engrane y pie): 3 datos. La solicitud aparece en Gestion > Comentarios (administrador),
+  en "Solicitudes de negocios y sugerencias". En la demo se guarda solo en ese equipo.
+- Los planes de membresia se ven desde ese mismo formulario. Avisos de eventos: pie de pagina o al
+  crear la cuenta.
+
+MI VIAJE (planificador para visitantes registrados)
+- Se abre desde el boton de maleta (itinerario) o desde el engrane. Cuenta gratuita: nombre, correo y PIN.
+- Plan de 1 a 7 dias con horarios y notas, generacion con un toque, orden por cercania, mapa,
+  impresion, WhatsApp, codigo QR y calendario (.ics).
+- Sin cuenta sigue libre todo lo demas, incluido el itinerario sencillo con el corazon. Cada lugar y
+  evento se puede compartir por WhatsApp o QR.
+- Un plan compartido lo ve cualquiera; para guardarlo y editarlo se pide cuenta.
+- La sesion se cierra al quedar inactivo el kiosko, salvo que se marque "mantener mi sesion".
+- Demostracion: cuenta y plan se guardan solo en el navegador donde se crearon.
+
+PUBLICAR EN INTERNET (GitHub Pages, gratuito)
+1. En github.com crea un repositorio nuevo (publico).
+2. "Add file" > "Upload files": arrastra TODO el contenido de la carpeta (index.html en la raiz,
+   con las carpetas icons y media). Confirma con "Commit changes".
+3. Settings > Pages > Source: "Deploy from a branch" > rama main, carpeta / (root) > Save.
+4. En unos minutos queda en https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+- Ya publicada, el QR abre en celulares y la pagina se puede instalar como app.
+- Blogger no sirve para este proyecto: no aloja carpetas con varios archivos ni el service worker.
+
+MAPA
+- Panel "Que quieres hacer?" con 4 categorias y filtro por tipo:
+  Aventura y naturaleza (aventura, ranchos y albercas); Cultura y fotografia (cultura, fotografia,
+  sedes de eventos, servicios); Comer, comprar y hotel (gastronomia, compras, hospedaje);
+  Salud y bienestar (turismo medico, spa). "Ver todo el mapa" quita el filtro.
+- Puntos de color por categoria (rombo = evento). Los cercanos se agrupan en un punto con el numero
+  de opciones; al tocarlo (o pasar el cursor) se abre la lista. Al acercar el mapa se separan.
+- Los dos spas son de EJEMPLO; reemplazar por negocios reales.
+
+ACCESO DE GESTION (engrane > "Acceso comercios y Ayuntamiento")
+- Ayuntamiento: la primera vez se crea el PIN de administrador (4 a 8 numeros).
+- Comercios: cuenta con correo + PIN (se registran solos o el Ayuntamiento los da de alta).
+- Lo que publican los comercios queda PENDIENTE hasta que el Ayuntamiento lo aprueba.
+- La sesion se cierra sola tras 2.5 min sin uso. 5 intentos fallidos bloquean 1 minuto.
+- IMPORTANTE: en esta demostracion PIN, cuentas y datos se guardan en el navegador de la
+  computadora. Un sitio real debe autenticar con Google/correo en un servidor.
+
+PANEL DE GESTION
+- Resumen, Lugares, Eventos, Aprobaciones, Promociones, Comentarios, Avisos, Sitio y logos,
+  Cuentas y Datos (administrador). Comercios ven: Mi comercio, Mis lugares, Mis eventos, Comentarios.
+- Formulario de comercio/lugar: datos, ubicacion en el mapa, contacto y redes, servicios,
+  destacados, oferta, video, hasta 6 fotos, spot de foto, y vista previa en vivo.
+- Formulario de evento: datos, fechas, sede, entrada/boletos, contacto, programa, cartel y
+  tema visual (masivos del Ayuntamiento o privados).
+- Promociones (pago): el Ayuntamiento registra plan, monto, vigencia y temas. Los lugares
+  promovidos salen primero y resaltados en el mapa (aro dorado y estrella); si participan en el
+  tema activo (p. ej. Navidad) reciben distintivo especial. Los comercios pueden solicitarla.
+- Sitio y logos: logo de Tecate Pueblo Magico, logos del pie de pagina (Ayuntamiento,
+  Desarrollo Economico, IMACTE y mas), contactos de Desarrollo Economico e IMACTE, hashtag,
+  tema visual y patrocinio.
+- Avisos: lista de suscriptores, exportar CSV, copiar correos, redactar aviso (mailto en CCO).
+- Spots de foto: cualquier lugar puede marcarse como spot; los de ejemplo se pueden borrar o editar.
+
+TEMAS
+- Automaticos por fecha: Fiestas Patrias, Dia de Muertos, Navidad, Ano Nuevo (editar en data.js).
+- Un evento masivo con tema tematiza la app mientras ocurre. Patrocinio con marca, logo, colores.
+
+DATOS DE EJEMPLO
+- Comercios, spots, eventos, comentarios y contactos de ejemplo llevan la etiqueta EJEMPLO.
+  Reemplazar por datos reales (Gestion > Sitio para contactos y logos; data.js para el resto).
+- Los contactos de Desarrollo Economico e IMACTE son de ejemplo: confirmar nombre oficial y datos.
+- Limite de almacenamiento: ~5 MB por navegador; las fotos se reducen automaticamente. En un
+  sitio real las fotos se guardan en un servidor/nube.
+
+PARAMETROS UTILES: ?idle=0 desactiva el modo atraccion | ?idle=60 lo activa a 60 s | ?fast omite la carga
+
+ARCHIVOS
+  index.html, styles.css, app.js (nucleo), community.js (pie, comentarios, spots, avisos),
+  admin.js (acceso y panel), viajero.js (Mi viaje), iconos.js (iconos animados), qrcode.min.js (QR, licencia MIT), map.js, data.js, icons.js, sw.js, manifest.webmanifest,
+  icons/, media/ (videos), servidor.ps1 + INICIAR-SERVIDOR.bat, INICIAR-KIOSKO.bat

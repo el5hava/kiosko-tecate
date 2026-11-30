@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8a5a3c">
+<meta name="description" content="Kiosko turístico digital de Tecate, Pueblo Mágico: mapa, eventos y lugares.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tecate">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Tecate Pueblo Mágico · Kiosko turístico</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="loading">
+
+<!-- Pantalla de carga -->
+<div id="splash" role="status" aria-live="polite">
+  <div class="splash-card">
+    <svg class="splash-logo" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="54" fill="none" stroke="#ecd2a4" stroke-width="3"/>
+      <path d="M18 84 L44 46 L58 64 L76 36 L102 84Z" fill="#ecd2a4"/>
+      <circle cx="84" cy="34" r="9" fill="#fff4cf"/>
+      <path d="M30 92 Q60 78 90 92" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <h1>Tecate <small>Pueblo Mágico</small></h1>
+    <p id="splash-msg">Preparando tu experiencia…</p>
+    <div class="bar"><i id="splash-bar"></i></div>
+  </div>
+</div>
+
+<div id="shell" hidden>
+  <header id="top">
+    <a class="brand" href="#/" aria-label="Inicio">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#8a5a3c"/><path d="M18 84 L44 46 L58 64 L76 36 L102 84Z" fill="#ecd2a4"/><circle cx="84" cy="34" r="9" fill="#fff4cf"/></svg>
+      <span><b>Tecate</b><em data-t="brandSub">Pueblo Mágico</em></span>
+    </a>
+    <nav id="nav-top" aria-label="Principal"></nav>
+    <div class="tools">
+      <button id="btn-trip" class="tool" aria-label="Mi itinerario">🧳<span id="trip-count" class="count" hidden>0</span></button>
+      <button id="btn-settings" class="tool" aria-label="Ajustes">⚙️</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <nav id="nav-bottom" aria-label="Principal móvil"></nav>
+</div>
+
+<!-- Modal -->
+<div id="modal" hidden>
+  <div class="modal-back" data-act="closeModal"></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="modal-x" data-act="closeModal" aria-label="Cerrar">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<!-- Itinerario -->
+<aside id="drawer" hidden aria-label="Mi itinerario">
+  <div class="drawer-back" data-act="closeTrip"></div>
+  <div class="drawer-card">
+    <div class="drawer-head"><h2 id="drawer-title">Mi itinerario</h2><button class="modal-x" data-act="closeTrip" aria-label="Cerrar">✕</button></div>
+    <div id="drawer-body"></div>
+  </div>
+</aside>
+
+<!-- Modo atracción (pantalla en reposo) -->
+<div id="attract" hidden>
+  <div id="attract-slide"></div>
+  <div class="attract-touch" id="attract-touch">Toca para comenzar</div>
+</div>
+
+<div id="pop" hidden></div>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+<script src="community.js"></script>
+<script src="admin.js"></script>
+<script src="qrcode.min.js"></script>
+<script src="viajero.js"></script>
+<script src="iconos.js"></script>
+</body>
+</html>

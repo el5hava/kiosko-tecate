@@ -1,0 +1,2 @@
+Coloca aqui el video de la portada con el nombre hero.mp4 (o hero.webm).
+Sugerido: 1920x1080, 10-30 s, sin audio, menos de 20 MB. Si no hay video, se muestra el paisaje animado.
